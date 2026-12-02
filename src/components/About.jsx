@@ -13,10 +13,7 @@ const About = () => {
                             alt="Profile" 
                             className="rounded-2xl shadow-2xl object-cover w-full h-full border-4 border-white dark:border-gray-800"
                         />
-                        <div className="absolute -bottom-4 -right-4 bg-blue-600 text-white p-4 rounded-lg hidden lg:block">
-                            <p className="text-2xl font-bold">1+</p>
-                            <p className="text-sm">Years Experience</p>
-                        </div>
+                       
                     </div>
                 </div>
 

@@ -22,10 +22,6 @@ export const router = createBrowserRouter([
         element: <AboutUs />,
       },
       {
-        path: '/service',
-        element: <Service />,
-      },
-      {
         path: '/contacts',
         element: <Contacts />,
       },
